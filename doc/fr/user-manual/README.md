@@ -1,6 +1,6 @@
 # Manuel utilisateur — OIE FHIR Mapper
 
-Ce manuel présente l'utilisation complète du plugin **OIE FHIR Mapper** dans l'administration web d'Open Integration Engine (OIE 4.7, Web Admin 1.3) :
+Ce manuel présente l'utilisation complète du plugin **OIE FHIR Mapper** dans l'administration web d'Open Integration Engine (OIE 4.7, Web Admin 1.4) :
 
 - **FHIR Mapper Transform** : éditeur graphique sur l'arbre d'un profil FHIR, règles JavaScript/E4X, assemblage multi-étapes de Bundles, jeux d'essai et trace par règle ;
 - **FHIR FML Transform** : exécution et édition de transformations **FHIR Mapping Language** (`StructureMap` ou texte FML inline) sur des ressources FHIR, des modèles logiques ou le modèle générique `OieMessage` ;
@@ -19,7 +19,7 @@ Ce manuel présente l'utilisation complète du plugin **OIE FHIR Mapper** dans l
 
 ## Prérequis et permissions
 
-Le serveur OIE doit disposer du plugin **FHIR Mapper** et du plugin [**FHIR Data Type 1.6.2**](https://github.com/matthydehoog/fhir-datatype-Eclipse-OIE/releases/tag/v1.6.2). Les chemins de packages et de profils configurés dans l'interface sont des chemins du **serveur OIE** (ou de son conteneur Docker), et non du poste client.
+Le serveur OIE doit disposer du plugin **FHIR Mapper** et du plugin [**FHIR Data Type 1.8.0**](https://github.com/matthydehoog/fhir-datatype-Eclipse-OIE/releases/tag/v1.8.0). Les chemins de packages et de profils configurés dans l'interface sont des chemins du **serveur OIE** (ou de son conteneur Docker), et non du poste client.
 
 Lorsque le contrôle d'accès par rôles (RBAC) est actif, cinq permissions gouvernent les fonctions du plugin :
 

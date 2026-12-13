@@ -3,10 +3,10 @@
 > **Status: In development (pre-1.0).**
 
 A plugin for [Open Integration Engine](https://github.com/OpenIntegrationEngine/engine)
-(OIE 4.7, Web Admin 1.3). It builds FHIR resources and Bundles from business
+(OIE 4.7, Web Admin 1.4). It builds FHIR resources and Bundles from business
 messages.
 It requires the [**FHIR Data Type**](https://github.com/matthydehoog/fhir-datatype-Eclipse-OIE)
-plugin, version 1.6.2 ([release](https://github.com/matthydehoog/fhir-datatype-Eclipse-OIE/releases/tag/v1.6.2)).
+plugin, version 1.8.0 ([release](https://github.com/matthydehoog/fhir-datatype-Eclipse-OIE/releases/tag/v1.8.0)).
 OIE FHIR Mapper is a separate project, not part of FHIR Data Type: please report
 bugs in [GitHub Issues](https://github.com/azepoyk/oie-fhir-mapper-plugin/issues)
 and use [GitHub Discussions](https://github.com/azepoyk/oie-fhir-mapper-plugin/discussions)
@@ -14,7 +14,7 @@ for questions, feedback and ideas.
 
 ## Install
 
-Prebuilt plugin archives (`fhir-mapper-<version>.zip`) are available on [GitHub Releases](https://github.com/azepoyk/oie-fhir-mapper-plugin/releases) and can be installed directly on an existing **OIE 4.7** server (with Web Support / Web Admin 1.3 and FHIR Data Type 1.6.2): download the zip, extract it into your OIE `extensions/` directory (or deploy it via OIE Administrator / `custom-extensions`), and restart OIE.
+Prebuilt plugin archives (`fhir-mapper-<version>.zip`) are available on [GitHub Releases](https://github.com/azepoyk/oie-fhir-mapper-plugin/releases) and can be installed directly on an existing **OIE 4.7** server (with Web Support / Web Admin 1.4 and FHIR Data Type 1.8.0): download the zip, extract it into your OIE `extensions/` directory (or deploy it via OIE Administrator / `custom-extensions`), and restart OIE.
 
 ## Try it
 
