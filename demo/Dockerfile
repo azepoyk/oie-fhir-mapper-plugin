@@ -20,18 +20,18 @@ RUN curl --fail --silent --show-error --location --max-time 300 \
     && echo "${OIE_TGZ_SHA256}  /tmp/oie.tar.gz" | sha256sum -c -
 
 # Official archives, checked against their SHA-256.
-# Web Support 1.3.0 includes Web Admin 1.3.0.
+# Web Support 1.4.0 includes Web Admin 1.4.0.
 RUN curl --fail --silent --show-error --location --max-time 300 \
       --header 'Accept: application/octet-stream' \
-      https://api.github.com/repos/gibson9583/oie-web-support-plugin/releases/assets/707054284 \
+      https://api.github.com/repos/gibson9583/oie-web-support-plugin/releases/assets/866631166 \
       --output /tmp/websupport.zip \
-    && echo '69a6b2285000d6c7356aaa547746528fe0bf145ba9bdf5d595fb9a390aff54ff  /tmp/websupport.zip' | sha256sum -c -
+    && echo 'd0da9d0dac2d7f9450295c49b5682e13621d5b295f2ab3215d5852d6007fba0d  /tmp/websupport.zip' | sha256sum -c -
 
-# Role Based Access Control 1.3.0 (diridium-com), for OIE 4.7.0.
+# Role Based Access Control 1.4.0 (diridium-com), for OIE 4.7.0.
 RUN curl --fail --silent --show-error --location --max-time 300 \
-      https://github.com/diridium-com/role-based-access-control/releases/download/v1.3.0/rbac-1.3.0.zip \
+      https://github.com/diridium-com/role-based-access-control/releases/download/v1.4.0/rbac-1.4.0.zip \
       --output /tmp/rbac.zip \
-    && echo 'f540cc77ebfadda88147f07fce412caff41abf30ad302ddca61f0b3f422d0cfd  /tmp/rbac.zip' | sha256sum -c -
+    && echo 'bb9c7f3a5878c103ed5632d8052abad25df4da8056002bdda907eac8f1ca7bff  /tmp/rbac.zip' | sha256sum -c -
 
 # Community Store 0.8.2 (gibson9583), for OIE 4.7.0.
 RUN curl --fail --silent --show-error --location --max-time 300 \
@@ -39,18 +39,18 @@ RUN curl --fail --silent --show-error --location --max-time 300 \
       --output /tmp/communitystore.zip \
     && echo '3fd4ce3a8ac954e57a941fd30b49e57e6eb91f83f4bdd37a5de5848c8477ad9e  /tmp/communitystore.zip' | sha256sum -c -
 
-# FHIR Data Type 1.6.2, without the POC mapper.
+# FHIR Data Type 1.8.0.
 RUN curl --fail --silent --show-error --location --max-time 300 \
       --header 'Accept: application/octet-stream' \
-      https://api.github.com/repos/matthydehoog/fhir-datatype-Eclipse-OIE/releases/assets/773430633 \
+      https://api.github.com/repos/matthydehoog/fhir-datatype-Eclipse-OIE/releases/assets/855362106 \
       --output /tmp/datatype-fhir.zip \
-    && echo '845f172761ef63539a2b0fc9a918c6723e646ac3a1bc9c3775a3fd721b822f00  /tmp/datatype-fhir.zip' | sha256sum -c -
+    && echo '4d2758afb262bb88e9053f94137972bfffb70009fe9ac84c918c4604f368d1af  /tmp/datatype-fhir.zip' | sha256sum -c -
 
 # OIE Flow UI 0.9.0 (azepoyk): Flows Monitoring and Channel Flow in Web Admin.
 RUN curl --fail --silent --show-error --location --max-time 300 \
       https://github.com/azepoyk/oie-flow-ui-plugin/releases/download/v0.9.0/flow-ui-0.9.0.zip \
       --output /tmp/flow-ui.zip \
-    && echo '6f15aba49f8ee81f41fa9b1bd1c1c8cc6b6ab5babc833a6ea0595cde87726e08  /tmp/flow-ui.zip' | sha256sum -c -
+    && echo '9fc794eb4eabda5b5a42546ca9caea40d721d68794fa74cb9120b6aed8150904  /tmp/flow-ui.zip' | sha256sum -c -
 
 # Public demo profiles, permanent releases from HL7 France and HL7 Europe.
 RUN curl --fail --silent --show-error --location --max-time 300 \
@@ -134,9 +134,9 @@ RUN --mount=type=cache,target=/root/.m2 \
     && mvn -B -ntp install:install-file -Dfile=/engine/client-core.jar \
       -DgroupId=com.mirth.connect -DartifactId=client-core -Dversion=4.7.0 -Dpackaging=jar \
     && mvn -B -ntp install:install-file -Dfile=/engine/datatype-fhir-api.jar \
-      -DgroupId=com.matthy.oie -DartifactId=datatype-fhir-api -Dversion=1.6.2 -Dpackaging=jar \
+      -DgroupId=com.matthy.oie -DartifactId=datatype-fhir-api -Dversion=1.8.0 -Dpackaging=jar \
     && mvn -B -ntp install:install-file -Dfile=/engine/datatype-fhir-engine.jar \
-      -DgroupId=com.matthy.oie -DartifactId=datatype-fhir-engine -Dversion=1.6.2 -Dpackaging=jar \
+      -DgroupId=com.matthy.oie -DartifactId=datatype-fhir-engine -Dversion=1.8.0 -Dpackaging=jar \
     && mvn -B -ntp package -DskipTests \
     && mkdir /extensions && cd /extensions && jar xf /build/target/fhir-mapper-*.zip
 
